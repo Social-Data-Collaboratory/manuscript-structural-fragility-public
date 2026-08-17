@@ -1,0 +1,19 @@
+# Raw and prepared data — never commit account identifiers
+raw/
+data/
+*.xlsx
+*.xls
+
+# ID reconciliation / de-identification crosswalks (contain raw identifiers)
+id_reconciliation.csv
+id_crosswalk_private.csv
+
+# Analysis outputs
+out/
+supp_table4_rerun/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
